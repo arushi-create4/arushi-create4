@@ -1,4 +1,4 @@
-## Hi, I am Arushi Khare, a B.Tech student currently enrolled in Electronics and Communication Engineering at Indira Gandhi Delhi Technical University for Women(IGDTUW). I am looking forward to internship opportunities!
+## Hi, I am Arushi Khare, a B.Tech student currently enrolled in Electronics and Communication Engineering at Indira Gandhi Delhi Technical University for Women(IGDTUW).
 
 <!--
 **arushi-create4/arushi-create4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
